@@ -1,6 +1,7 @@
 import curses
 import random
 import time
+#
 
 RACE_SECONDS = 300
 
